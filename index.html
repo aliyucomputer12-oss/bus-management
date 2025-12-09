@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Bus Management — Prototype</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- APP SHELL -->
+  <div id="root" class="app">
+    <!-- AUTH -->
+    <div id="auth" class="auth-screen">
+      <div class="auth-card">
+        <h1 class="brand">BusManager</h1>
+
+        <div id="loginView" class="auth-view">
+          <h2>Welcome back</h2>
+          <input id="loginEmail" type="email" placeholder="Email" autocomplete="username" />
+          <input id="loginPassword" type="password" placeholder="Password" autocomplete="current-password" />
+          <button id="btnLogin" class="btn primary">Login</button>
+          <p class="muted">No account? <button id="showSignup" class="link">Create one</button></p>
+        </div>
+
+        <div id="signupView" class="auth-view hidden">
+          <h2>Create account</h2>
+          <input id="signupEmail" type="email" placeholder="Email" />
+          <input id="signupPassword" type="password" placeholder="Password" />
+          <button id="btnSignup" class="btn primary">Sign up</button>
+          <p class="muted">Already have one? <button id="showLogin" class="link">Login</button></p>
+        </div>
+      </div>
+      <footer class="auth-footer">Prototype — Local-only (localStorage)</footer>
+    </div>
+
+    <!-- MAIN APP -->
+    <div id="app" class="hidden">
+      <header class="topbar">
+        <div class="left">
+          <button id="menuBtn" class="icon-btn">☰</button>
+          <h1 class="title">Bus Manager</h1>
+        </div>
+        <div class="right">
+          <button id="themeToggle" class="icon-btn" title="Toggle theme">🌓</button>
+        </div>
+      </header>
+
+      <main id="main" class="main-area">
+        <!-- dynamic content injected here -->
+      </main>
+
+      <!-- floating action button -->
+      <button id="fab" class="fab hidden">＋</button>
+
+      <nav class="bottom-nav">
+        <button class="nav-item active" data-screen="dashboard">🏠<span>Home</span></button>
+        <button class="nav-item" data-screen="buses">🚌<span>Buses</span></button>
+        <button class="nav-item" data-screen="drivers">👨‍✈️<span>Drivers</span></button>
+        <button class="nav-item" data-screen="finance">💰<span>Finance</span></button>
+        <button class="nav-item" data-screen="maintenance">🛠️<span>Repairs</span></button>
+        <button class="nav-item" data-screen="trips">📋<span>Trips</span></button>
+        <button class="nav-item" data-screen="settings">⚙️<span>More</span></button>
+      </nav>
+    </div>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
